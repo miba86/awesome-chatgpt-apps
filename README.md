@@ -475,6 +475,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [Whiteboard by Athena AI](https://chatgpt.com/apps/whiteboard-by-athena-ai/asdk_app_6948cdcd2ad8819196c54ca89bab6cf9) - Collaborative AI whiteboard. *Use case: Brainstorm and diagram ideas on a shared AI-powered whiteboard.*
 - [YouCam AI Agent (beta)](https://chatgpt.com/apps/youcam-ai-agent-beta/asdk_app_6a21536b796c81919c0f0cc8c00565cc) - AI photo analysis and editing. *Use case: Analyze, edit, and transform photos with AI.*
 - [zeroheight](https://chatgpt.com/apps/zeroheight/asdk_app_69cd22ef3fcc819197d418b99a2db6e6) - Design system documentation. *Use case: Connect and document your design system components.*
+- - [Zebracat](https://chatgpt.com/plugins/plugin_asdk_app_6b0861a8721c8191b8894f489ac1f6a7) - AI video generator for creating, automating, and publishing short-form videos and UGC ads from prompts, scripts, links, or audio. *Use case: Generate short-form social videos, product videos, and UGC ads directly in ChatGPT, or use Zebracat via web app, plugins, MCP, and API.*
 
 ## Development Tools
 
